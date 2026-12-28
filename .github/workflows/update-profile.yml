@@ -1,0 +1,47 @@
+name: Update GitHub Profile Stats & Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Update Tokyo Night stats, streak & activity SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_stats.py --skip-snake
+
+      - name: Generate Contribution Grid Snake (Dark & Light)
+        uses: Platane/snk@v3
+        continue-on-error: true
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake-light.svg
+            assets/snake-dark.svg?palette=github-dark&color_snake=#bb9af7&color_dots=#24283b,#2e3c64,#3d59a1,#7aa2f7,#bb9af7
+
+      - name: Commit updated profile assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain assets/)" ]; then
+            git add assets/
+            git commit -m "chore: update stats, streak, and contribution snake"
+            git push
+          else
+            echo "No profile updates needed."
+          fi

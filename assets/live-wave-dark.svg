@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 66" width="1000" height="66" fill="none" shape-rendering="geometricPrecision">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+    </style>
+    <linearGradient id="waveG1_dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7AA2F7" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#7DCFFF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#BB9AF7" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="waveG2_dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#BB9AF7" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#BB9AF7" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#7AA2F7" stop-opacity="0.1"/>
+    </linearGradient>
+    <clipPath id="waveClip_dark">
+      <rect x="0" y="0" width="1000" height="66"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#waveClip_dark)">
+    <path d="M 0,39.3 L 25,37.0 L 50,34.3 L 75,31.5 L 100,28.8 L 125,26.5 L 150,24.9 L 175,24.1 L 200,24.1 L 225,25.0 L 250,26.7 L 275,29.0 L 300,31.7 L 325,34.5 L 350,37.2 L 375,39.5 L 400,41.1 L 425,41.9 L 450,41.9 L 475,41.0 L 500,39.3 L 525,37.0 L 550,34.3 L 575,31.5 L 600,28.8 L 625,26.5 L 650,24.9 L 675,24.1 L 700,24.1 L 725,25.0 L 750,26.7 L 775,29.0 L 800,31.7 L 825,34.5 L 850,37.2 L 875,39.5 L 900,41.1 L 925,41.9 L 950,41.9 L 975,41.0 L 1000,39.3 L 1025,37.0 L 1050,34.3 L 1075,31.5 L 1100,28.8 L 1125,26.5 L 1150,24.9 L 1175,24.1 L 1200,24.1 L 1225,25.0 L 1250,26.7 L 1275,29.0 L 1300,31.7 L 1325,34.5 L 1350,37.2 L 1375,39.5 L 1400,41.1 L 1425,41.9 L 1450,41.9 L 1475,41.0 L 1500,39.3 L 1525,37.0 L 1550,34.3 L 1575,31.5 L 1600,28.8 L 1625,26.5 L 1650,24.9 L 1675,24.1 L 1700,24.1 L 1725,25.0 L 1750,26.7 L 1775,29.0 L 1800,31.7 L 1825,34.5 L 1850,37.2 L 1875,39.5 L 1900,41.1 L 1925,41.9 L 1950,41.9 L 1975,41.0 L 2000,39.3" stroke="url(#waveG2_dark)" stroke-width="1.8" fill="none">
+      <animateTransform attributeName="transform" type="translate" from="0,0" to="-500,0" dur="7s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 0,33.0 L 25,36.4 L 50,39.5 L 75,41.9 L 100,43.5 L 125,44.0 L 150,43.5 L 175,41.9 L 200,39.5 L 225,36.4 L 250,33.0 L 275,29.6 L 300,26.5 L 325,24.1 L 350,22.5 L 375,22.0 L 400,22.5 L 425,24.1 L 450,26.5 L 475,29.6 L 500,33.0 L 525,36.4 L 550,39.5 L 575,41.9 L 600,43.5 L 625,44.0 L 650,43.5 L 675,41.9 L 700,39.5 L 725,36.4 L 750,33.0 L 775,29.6 L 800,26.5 L 825,24.1 L 850,22.5 L 875,22.0 L 900,22.5 L 925,24.1 L 950,26.5 L 975,29.6 L 1000,33.0 L 1025,36.4 L 1050,39.5 L 1075,41.9 L 1100,43.5 L 1125,44.0 L 1150,43.5 L 1175,41.9 L 1200,39.5 L 1225,36.4 L 1250,33.0 L 1275,29.6 L 1300,26.5 L 1325,24.1 L 1350,22.5 L 1375,22.0 L 1400,22.5 L 1425,24.1 L 1450,26.5 L 1475,29.6 L 1500,33.0 L 1525,36.4 L 1550,39.5 L 1575,41.9 L 1600,43.5 L 1625,44.0 L 1650,43.5 L 1675,41.9 L 1700,39.5 L 1725,36.4 L 1750,33.0 L 1775,29.6 L 1800,26.5 L 1825,24.1 L 1850,22.5 L 1875,22.0 L 1900,22.5 L 1925,24.1 L 1950,26.5 L 1975,29.6 L 2000,33.0" stroke="url(#waveG1_dark)" stroke-width="2.2" fill="none">
+      <animateTransform attributeName="transform" type="translate" from="-500,0" to="0,0" dur="5.2s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <rect x="330" y="18" width="340" height="30" rx="15" fill="#1A1B26" stroke="#292E42" stroke-width="1.2"/>
+  <circle cx="352" cy="33" r="4" fill="#7DCFFF">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="508" y="37" text-anchor="middle" class="mono" font-size="11" font-weight="700" letter-spacing="1" fill="#C0CAF5">
+    LIVE ANALYTICS &amp; CONTRIBUTION PULSE
+  </text>
+</svg>

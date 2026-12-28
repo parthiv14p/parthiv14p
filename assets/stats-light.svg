@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 210" width="495" height="210" fill="none" shape-rendering="geometricPrecision">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+    </style>
+    <linearGradient id="ringGrad_light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2E6BE6"/>
+      <stop offset="100%" stop-color="#7C4DFF"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="493" height="208" rx="12" fill="#FFFFFF" stroke="#D5D8E4" stroke-width="1.3"/>
+  <text x="24" y="34" class="sans" font-size="18" font-weight="800" fill="#2E6BE6">Parthiv's GitHub Stats</text>
+  <line x1="24" y1="48" x2="471" y2="48" stroke="#E5E8F0" stroke-width="1"/>
+  <text x="24" y="76" class="mono" font-size="13.5" font-weight="700" fill="#B4690E">★</text>
+  <text x="48" y="76" class="sans" font-size="13.5" font-weight="600" fill="#2E3440">Total Stars Earned:</text>
+  <text x="315" y="76" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#11131C">5</text>
+  <text x="24" y="103" class="mono" font-size="13.5" font-weight="700" fill="#2E6BE6">⑂</text>
+  <text x="48" y="103" class="sans" font-size="13.5" font-weight="600" fill="#2E3440">Total Commits (1Y):</text>
+  <text x="315" y="103" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#11131C">89</text>
+  <text x="24" y="130" class="mono" font-size="13.5" font-weight="700" fill="#3E7B27">⇪</text>
+  <text x="48" y="130" class="sans" font-size="13.5" font-weight="600" fill="#2E3440">Total Contributions:</text>
+  <text x="315" y="130" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#11131C">93</text>
+  <text x="24" y="157" class="mono" font-size="13.5" font-weight="700" fill="#7C4DFF">◫</text>
+  <text x="48" y="157" class="sans" font-size="13.5" font-weight="600" fill="#2E3440">Public Repositories:</text>
+  <text x="315" y="157" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#11131C">7</text>
+  <text x="24" y="184" class="mono" font-size="13.5" font-weight="700" fill="#008299">◈</text>
+  <text x="48" y="184" class="sans" font-size="13.5" font-weight="600" fill="#2E3440">Member Since:</text>
+  <text x="315" y="184" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#11131C">2024</text>
+  <circle cx="408" cy="124" r="38" stroke="#E6E9F2" stroke-width="7"/>
+  <circle cx="408" cy="124" r="38" stroke="url(#ringGrad_light)" stroke-width="7" stroke-linecap="round" stroke-dasharray="238.8" stroke-dashoffset="90.7" transform="rotate(-90 408 124)">
+    <animate attributeName="stroke-dashoffset" from="238.8" to="90.7" dur="1.3s" fill="freeze"/>
+  </circle>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0 408 124" to="360 408 124" dur="6s" repeatCount="indefinite"/>
+    <circle cx="408" cy="86" r="4.2" fill="#008299"/>
+  </g>
+  <text x="408" y="133" text-anchor="middle" class="sans" font-size="28" font-weight="800" fill="#11131C">A</text>
+  <text x="408" y="182" text-anchor="middle" class="mono" font-size="10.5" fill="#6C7393">ACTIVE DEV</text>
+</svg>
