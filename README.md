@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://parthivptl.vercel.app" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Portfolio-Live-7AA2F7?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1A1B26" alt="Portfolio" /></a>
-  <a href="https://kaviq-architecture.vercel.app" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/KAVIQ-Architecture-BB9AF7?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=1A1B26" alt="KAVIQ Architecture" /></a>
+  <a href="https://kaviqhome.vercel.app" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/KAVIQ-Architecture-BB9AF7?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=1A1B26" alt="KAVIQ Architecture" /></a>
   <a href="https://parthivptl.vercel.app/Parthiv-Patel-Resume.pdf" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Resume-PDF-9ECE6A?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=1A1B26" alt="Resume" /></a>
   <a href="https://www.linkedin.com/in/parthiv-patel-40ba063a3" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1A1B26" alt="LinkedIn" /></a>
   <a href="https://x.com/Parthivp17" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/%40Parthivp17-7DCFFF?style=for-the-badge&logo=x&logoColor=white&labelColor=1A1B26" alt="X" /></a>
