@@ -17,10 +17,10 @@
   <text x="315" y="76" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#11131C">5</text>
   <text x="24" y="103" class="mono" font-size="13.5" font-weight="700" fill="#2E6BE6">⑂</text>
   <text x="48" y="103" class="sans" font-size="13.5" font-weight="600" fill="#2E3440">Total Commits (1Y):</text>
-  <text x="315" y="103" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#11131C">106</text>
+  <text x="315" y="103" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#11131C">115</text>
   <text x="24" y="130" class="mono" font-size="13.5" font-weight="700" fill="#3E7B27">⇪</text>
   <text x="48" y="130" class="sans" font-size="13.5" font-weight="600" fill="#2E3440">Total Contributions:</text>
-  <text x="315" y="130" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#11131C">118</text>
+  <text x="315" y="130" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#11131C">130</text>
   <text x="24" y="157" class="mono" font-size="13.5" font-weight="700" fill="#7C4DFF">◫</text>
   <text x="48" y="157" class="sans" font-size="13.5" font-weight="600" fill="#2E3440">Public Repositories:</text>
   <text x="315" y="157" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#11131C">7</text>
@@ -28,8 +28,8 @@
   <text x="48" y="184" class="sans" font-size="13.5" font-weight="600" fill="#2E3440">Member Since:</text>
   <text x="315" y="184" text-anchor="end" class="mono" font-size="14" font-weight="700" fill="#11131C">2024</text>
   <circle cx="408" cy="124" r="38" stroke="#E6E9F2" stroke-width="7"/>
-  <circle cx="408" cy="124" r="38" stroke="url(#ringGrad_light)" stroke-width="7" stroke-linecap="round" stroke-dasharray="238.8" stroke-dashoffset="50.9" transform="rotate(-90 408 124)">
-    <animate attributeName="stroke-dashoffset" from="238.8" to="50.9" dur="1.3s" fill="freeze"/>
+  <circle cx="408" cy="124" r="38" stroke="url(#ringGrad_light)" stroke-width="7" stroke-linecap="round" stroke-dasharray="238.8" stroke-dashoffset="31.8" transform="rotate(-90 408 124)">
+    <animate attributeName="stroke-dashoffset" from="238.8" to="31.8" dur="1.3s" fill="freeze"/>
   </circle>
   <g>
     <animateTransform attributeName="transform" type="rotate" from="0 408 124" to="360 408 124" dur="6s" repeatCount="indefinite"/>
